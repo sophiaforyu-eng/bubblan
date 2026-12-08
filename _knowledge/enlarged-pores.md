@@ -10,6 +10,8 @@ image: /assets/images/knowledge/enlarged-pores/cheek-texture.webp
 
 <style>
 .pore-figure{margin:24px 0}.pore-figure img{display:block;width:100%;height:auto;border-radius:14px;margin:0!important}.pore-figure figcaption{font-size:.85em;color:#6e6778;margin-top:8px}.pore-hero img{aspect-ratio:16/9;object-fit:cover;object-position:70% 42%}.pore-side{display:grid;grid-template-columns:minmax(100px,200px) minmax(0,1fr);gap:20px;align-items:start}.pore-cta{padding:20px;border-radius:16px;background:#f7f2fb;margin:24px 0}.pore-cta .btns{flex-wrap:wrap}@media(max-width:560px){.pore-side{grid-template-columns:1fr;gap:12px}.pore-side img{max-height:280px;object-fit:cover}.pore-cta{padding:15px}}
+
+.pore-product-row{display:grid;grid-template-columns:minmax(104px,150px) minmax(0,1fr);align-items:center;gap:20px;margin:0 0 12px;border:1px solid #e8deef;border-radius:16px;padding:16px}.pore-product-row img{display:block;width:100%;height:auto;border-radius:14px;margin:0!important;box-shadow:none!important}.pore-product-row p{margin:8px 0!important}.pore-product-row strong{font-size:1.06em}.pore-product-row .btns{margin-top:10px}.pore-product-row .btn{white-space:normal}@media(max-width:560px){.pore-product-row{grid-template-columns:92px minmax(0,1fr);gap:12px}.pore-product-row .btn{font-size:.9em;padding:8px 12px}}
 </style>
 
 <figure class="pore-figure pore-hero"><img src="{{ '/assets/images/knowledge/enlarged-pores/cheek-texture.webp' | relative_url }}" alt="真人臉頰自然肌膚紋理與毛孔局部特寫" width="1280" height="720" fetchpriority="high"><figcaption>自然肌膚紋理示意，非店內顧客或護理案例。攝影：Angela Roma／Pexels。</figcaption></figure>
@@ -111,6 +113,8 @@ image: /assets/images/knowledge/enlarged-pores/cheek-texture.webp
 ### 1. 溫和清潔
 
 一般可從早晚各一次的洗臉習慣開始，再依出汗程度、活動及個人膚況調整。避免使用過熱的水，也不要為了去除油光而用力搓揉肌膚。[5]
+
+<div class="pore-product-row"><img src="{{ '/assets/images/products/5d-cleansing-mousse.webp' | relative_url }}" alt="花漾皙5D玻尿酸淨柔慕斯官方產品照" loading="lazy" width="1000" height="1000"><div><strong>溫和清潔｜5D玻尿酸淨柔慕斯</strong><p>細緻慕斯泡沫，作為日常臉部清潔的選擇。</p><div class="btns"><a class="btn primary" href="{{ '/products/5d-cleansing-mousse/' | relative_url }}">了解產品 →</a></div></div></div>
 
 ### 2. 避免自行反覆擠壓粉刺
 
