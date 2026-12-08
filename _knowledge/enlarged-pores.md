@@ -3,7 +3,7 @@ title: 毛孔粗大怎麼改善？為什麼認真保養，毛孔還是這麼明�
 seo_title: 毛孔粗大怎麼改善？粉刺、出油與毛孔保養全解析
 description: 鼻頭粉刺、臉頰毛孔明顯、底妝不服貼？泡泡臉八德館帶妳了解毛孔粗大的常見原因、專業清粉刺的保養價值，以及日常清潔、保濕與防曬方向。
 date: '2026-12-07'
-updated: '2026-12-07'
+updated: '2026-12-08'
 author: 泡泡臉八德館
 image: /assets/images/knowledge/enlarged-pores/cheek-texture.webp
 ---
@@ -68,7 +68,9 @@ image: /assets/images/knowledge/enlarged-pores/cheek-texture.webp
 
 每個人的出油程度、粉刺堆積情形與肌膚耐受度不同，適合的護膚方式和頻率也不一樣。如果妳不知道該怎麼開始，可以先和我們討論膚況，再決定適合的保養方向。
 
-延伸閱讀：[做臉清粉刺到底能不能清乾淨？]({{ '/knowledge/facial-comedone-cleansing/' | relative_url }})
+### 延伸閱讀｜粉刺為什麼總是清不完？
+
+<div class="btns"><a class="btn primary" href="{{ '/knowledge/facial-comedone-cleansing/' | relative_url }}" style="white-space:normal;max-width:100%">做臉清粉刺到底能不能清乾淨？ →</a></div>
 
 <div class="btns"><a class="btn primary" href="{{ site.business.line }}" target="_blank" rel="noopener">加入官方 LINE｜諮詢粉刺與毛孔保養</a></div>
 
@@ -84,7 +86,9 @@ image: /assets/images/knowledge/enlarged-pores/cheek-texture.webp
 
 **控油的目的不是讓肌膚完全沒有油脂，而是維持適當的清潔與舒適度。**
 
-延伸閱讀：[臉容易出油，真的是因為缺水嗎？破解外油內乾的保養迷思]({{ '/knowledge/oily-skin-dehydration-myth/' | relative_url }})
+### 延伸閱讀｜臉容易出油，真的是因為缺水嗎？
+
+<div class="btns"><a class="btn primary" href="{{ '/knowledge/oily-skin-dehydration-myth/' | relative_url }}" style="white-space:normal;max-width:100%">臉容易出油，真的是因為缺水嗎？破解外油內乾的保養迷思 →</a></div>
 
 ## 保濕可以改善毛孔粗大的外觀嗎？
 
