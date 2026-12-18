@@ -1,5 +1,4 @@
----
----
 User-agent: *
 Allow: /
-Sitemap: {{ '/sitemap.xml' | absolute_url }}
+
+Sitemap: https://bubblan.tw/sitemap.xml

@@ -1,4 +1,5 @@
 ---
+published: false
 title: 鑽白CC素顏防曬霜
 description: 日常防曬與自然潤色，品牌標示 SPF50+、PA+++。
 image: /assets/images/products/cc-sunscreen-cream.webp

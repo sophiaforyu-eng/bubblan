@@ -1,4 +1,5 @@
 ---
+published: false
 title: 瞬導深效12HR™保濕精萃
 description: 輕盈質地的保濕精華，幫助肌膚維持水潤與舒適感。
 image: /assets/images/products/12hr-moisturizing-essence.webp

@@ -1,4 +1,5 @@
 ---
+published: false
 title: 5D玻尿酸淨柔慕斯
 description: 細緻慕斯泡沫，適合每日臉部清潔，兼顧洗後舒適感。
 image: /assets/images/products/5d-cleansing-mousse.webp
