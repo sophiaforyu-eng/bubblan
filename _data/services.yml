@@ -14,20 +14,11 @@
   detail_url:
   inquiry: https://lin.ee/nVp3FHX
 
-- name: 極致膠原肌膚修護
-  price: "$1888"
-  summary: 肌膚潔淨｜膠原保養｜彈潤修護
-  include: 本項目含手部保養
-  image: /assets/images/services/collagen-repair.webp
-  image_alt: 極致膠原肌膚修護 $1888
-  detail_url:
-  inquiry: https://lin.ee/nVp3FHX
-
-- name: 極致膠原緊緻管理
+- name: 極致膠原輪廓管理
   price: "$2288"
-  summary: 肌膚潔淨｜膠原保養｜緊緻調理
-  include: 本項目含手部保養
+  summary: 膠原保養｜輪廓調理｜小臉撥筋
+  include: 本項目含手部保養、肩頸按摩與小臉撥筋
   image: /assets/images/services/collagen-firming.webp
-  image_alt: 極致膠原緊緻管理 $2288
+  image_alt: 極致膠原輪廓管理 $2288
   detail_url:
   inquiry: https://lin.ee/nVp3FHX
