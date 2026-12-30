@@ -31,10 +31,11 @@ if(window===window.top && ['https://bubblan.tw','https://ai.bubblan.tw'].include
  const a=e.target.closest('a');if(!a)return
  const ai=location.hostname==='ai.bubblan.tw', shop=a.hostname==='www.aquac.com.tw'
  const label=a.closest('#ai-business')?'ai_company_line_click':a.hostname==='lin.ee'?(ai?'ai_line_click':a.closest('#homecare')||a.textContent.includes('現貨')?'homecare_line_click':'line_booking_click'):shop?'agent_product_click':a.hostname==='maps.app.goo.gl'?(ai?'ai_maps_click':'maps_click'):ai&&a.hash==='#services'?'ai_services_click':a.protocol==='tel:'?'phone_click':''
- if(label)gtag('event',label,{placement:a.closest('article[id],aside,section,header,nav')?.id||'navigation',product_id:shop?a.searchParams.get('prod_no'):undefined})
+ const course=a.closest('#serviceTrack .slide')?.querySelector('h3')?.textContent.trim();
+ if(label)gtag('event',label,{...(course && label==='line_booking_click'?{service_name:course}:{}),placement:a.closest('article[id],aside,section,header,nav')?.id||'navigation',product_id:shop?a.searchParams.get('prod_no'):undefined})
  },true)
 }
-</script><title>桃園八德做臉｜清粉刺・肌膚管理｜泡泡臉八德館</title><meta name="description" content="泡泡臉八德館位於桃園市八德區廣興五街 53 號。單次做臉 $1,088 起，含卸妝清潔與手工清粉刺。預約免訂金，不綁課、不儲值、不主動推銷產品。週六公休，其他時間採預約制。當天預約請至少提前 3 小時。"><link rel="canonical" href="https://bubblan.tw/"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:locale" content="zh_TW"><meta property="og:type" content="website"><meta property="og:title" content="桃園八德做臉｜清粉刺・肌膚管理｜泡泡臉八德館"><meta property="og:description" content="泡泡臉八德館位於桃園市八德區廣興五街 53 號。單次做臉 $1,088 起，含卸妝清潔與手工清粉刺。預約免訂金，不綁課、不儲值、不主動推銷產品。週六公休，其他時間採預約制。當天預約請至少提前 3 小時。"><meta property="og:url" content="https://bubblan.tw/"><meta property="og:image" content="https://bubblan.tw/assets/v322/63ac2ac5b78ae4.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bubblan.tw/assets/v322/63ac2ac5b78ae4.webp"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BeautySalon","@id":"https://bubblan.tw/#bade","name":"泡泡臉八德館","url":"https://bubblan.tw/","telephone":"+886986239526","address":{"@type":"PostalAddress","streetAddress":"廣興五街53號","addressLocality":"八德區","addressRegion":"桃園市","addressCountry":"TW"},"description":"桃園市八德區的預約制護膚空間，提供單次臉部保養服務。","sameAs":["https://www.instagram.com/bubblan_53/"],"image":"https://bubblan.tw/assets/v322/63ac2ac5b78ae4.webp","logo":"https://bubblan.tw/assets/v322/b2805c6a54b76d.png","hasMap":"https://maps.app.goo.gl/2h9GzXbw1Z3kncSu6","contactPoint":{"@type":"ContactPoint","contactType":"預約與企業特約洽詢","telephone":"+886986239526","url":"https://lin.ee/nVp3FHX"},"priceRange":"NT$1,088–2,500（含夜間護膚）","hasOfferCatalog":{"@id":"https://bubblan.tw/#services"}},{"@type":"WebSite","@id":"https://bubblan.tw/#website","name":"泡泡臉八德館","url":"https://bubblan.tw/","publisher":{"@id":"https://bubblan.tw/#bade"},"inLanguage":"zh-Hant-TW"},{"@type":"WebPage","name":"桃園八德做臉｜清粉刺・肌膚管理｜泡泡臉八德館","url":"https://bubblan.tw/","description":"泡泡臉八德館位於桃園市八德區廣興五街 53 號。單次做臉 $1,088 起，含卸妝清潔與手工清粉刺。預約免訂金，不綁課、不儲值、不主動推銷產品。週六公休，其他時間採預約制。當天預約請至少提前 3 小時。","about":{"@id":"https://bubblan.tw/#bade"},"inLanguage":"zh-Hant-TW"},{"@type":"OfferCatalog","@id":"https://bubblan.tw/#services","name":"八德館單次護膚","itemListElement":[{"@type":"Offer","price":1088,"priceCurrency":"TWD","url":"https://bubblan.tw/#service-1088","itemOffered":{"@type":"Service","name":"泡泡進階保濕","provider":{"@id":"https://bubblan.tw/#bade"},"description":"泡泡進階保濕 乾燥、缺水、粉刺較少 補水保濕、簡單保養 $1,088 約 50 分鐘 ","url":"https://bubblan.tw/#service-1088"}},{"@type":"Offer","price":1588,"priceCurrency":"TWD","url":"https://bubblan.tw/#service-1588","itemOffered":{"@type":"Service","name":"水油平衡護理","provider":{"@id":"https://bubblan.tw/#bade"},"description":"水油平衡護理 粉刺、黑頭比較多 給清潔與粉刺處理更多時間，搭配角質調理、水油平衡。 $1,588 約 90 分鐘 ","url":"https://bubblan.tw/#service-1588"}},{"@type":"Offer","name":"夜間水油平衡護理","price":2500,"priceCurrency":"TWD","url":"https://bubblan.tw/#night-care","itemOffered":{"@type":"Service","name":"水油平衡護理（夜間）","provider":{"@id":"https://bubblan.tw/#bade"},"description":"21:00、22:00、23:00 開始的預約僅提供水油平衡護理，夜間總價 NT$2,500。內容與一般時段的水油平衡護理相同，約 90 分鐘。"}},{"@type":"Offer","price":2288,"priceCurrency":"TWD","url":"https://bubblan.tw/#service-2288","itemOffered":{"@type":"Service","name":"極致膠原輪廓管理","provider":{"@id":"https://bubblan.tw/#bade"},"description":"極致膠原輪廓管理 想更享受，也在意輪廓與緊緻 膠原保養、輪廓調理、小臉撥筋 $2,288 約 100 分鐘 含手部保養＋肩頸按摩＋小臉撥筋 ","url":"https://bubblan.tw/#service-2288"}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"兩個人可以一起預約嗎？","acceptedAnswer":{"@type":"Answer","text":"請用 LINE 告訴我們兩位方便的日期和時段，我們會確認有沒有兩個同時段的空位。若已選好項目，也可以一起說。"}},{"@type":"Question","name":"預約需要訂金嗎？臨時要改期怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"預約不需要付訂金。當天預約請至少提前 3 小時。21:00、22:00、23:00 開始的預約僅提供水油平衡護理，夜間總價 NT$2,500。若要改期，請用 LINE 告訴我們原預約時間和想改的時段，方便我們查詢空位。"}},{"@type":"Question","name":"來店前要先卸妝嗎？","acceptedAnswer":{"@type":"Answer","text":"只做臉可以帶妝來，已含卸妝清潔。單做 AI 肌膚檢測請素顏。同一天想兩項都做，預約時先用 LINE 跟我們確認安排。"}},{"@type":"Question","name":"手工清粉刺會痛嗎？","acceptedAnswer":{"@type":"Answer","text":"每個人對力道的感受不同。如果妳怕痛，可以在開始前告訴美容師，過程中感到不舒服也請隨時說。"}},{"@type":"Question","name":"男生可以預約嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，男生也可以預約護膚服務。"}},{"@type":"Question","name":"痘痘正在嚴重發炎？","acceptedAnswer":{"@type":"Answer","text":"建議先由皮膚科評估，等狀況穩定後再安排做臉。"}},{"@type":"Question","name":"剛做完醫美可以嗎？","acceptedAnswer":{"@type":"Answer","text":"請先依照施作醫師的術後照護建議。何時可以做臉，也請先向醫師確認，再安排預約。"}},{"@type":"Question","name":"付款方式","acceptedAnswer":{"@type":"Answer","text":"現金 網銀 QR Code LINE QR Code 目前不收信用卡。 目前未提供 LINE Pay。"}},{"@type":"Question","name":"停車方便嗎？","acceptedAnswer":{"@type":"Answer","text":"店門口不能停車，但轉角附近有多處路邊停車格。 Google Maps 導航"}}]}]}</script><link rel="icon" href="data:,"><style>.movie{min-width:0;position:relative}
+</script><title>桃園八德做臉推薦｜手工清粉刺・單次護膚 $1,088 起｜泡泡臉八德館</title><meta name="description" content="桃園八德做臉、手工清粉刺，日間男女皆可預約，夜間限女性。泡泡臉八德館日間護膚單次 $1,088 起，粉刺較多推薦 $1,588 水油平衡護理。日間免訂金。21:00、22:00、23:00 開始僅提供水油平衡護理，總價 $2,500，以虛擬帳號匯款，訂金 $500 入帳後預約才成立。"><link rel="canonical" href="https://bubblan.tw/"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:locale" content="zh_TW"><meta property="og:type" content="website"><meta property="og:title" content="桃園八德做臉推薦｜手工清粉刺・單次護膚 $1,088 起｜泡泡臉八德館"><meta property="og:description" content="桃園八德做臉、手工清粉刺，日間男女皆可預約，夜間限女性。泡泡臉八德館日間護膚單次 $1,088 起，粉刺較多推薦 $1,588 水油平衡護理。日間免訂金。21:00、22:00、23:00 開始僅提供水油平衡護理，總價 $2,500，以虛擬帳號匯款，訂金 $500 入帳後預約才成立。"><meta property="og:url" content="https://bubblan.tw/"><meta property="og:image" content="https://bubblan.tw/assets/v322/63ac2ac5b78ae4.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bubblan.tw/assets/v322/63ac2ac5b78ae4.webp"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BeautySalon","@id":"https://bubblan.tw/#bade","name":"泡泡臉八德館","url":"https://bubblan.tw/","telephone":"+886986239526","address":{"@type":"PostalAddress","streetAddress":"廣興五街53號","addressLocality":"八德區","addressRegion":"桃園市","addressCountry":"TW"},"description":"桃園八德預約制做臉與肌膚管理，日間男女皆可預約，夜間限女性。三項護膚均含手工清粉刺，週六公休，當天預約請至少提前 3 小時，日間預約以美容師回覆確認為準。夜間預約須匯款至虛擬帳號，訂金 $500 入帳後才成立。","sameAs":["https://www.instagram.com/bubblan_53/"],"image":"https://bubblan.tw/assets/v322/63ac2ac5b78ae4.webp","logo":"https://bubblan.tw/assets/v322/b2805c6a54b76d.png","hasMap":"https://maps.app.goo.gl/2h9GzXbw1Z3kncSu6","contactPoint":{"@type":"ContactPoint","contactType":"預約與企業特約洽詢","telephone":"+886986239526","url":"https://lin.ee/nVp3FHX"},"priceRange":"NT$1,088–2,500（含夜間護膚）","hasOfferCatalog":{"@id":"https://bubblan.tw/#services"}},{"@type":"WebSite","@id":"https://bubblan.tw/#website","name":"泡泡臉八德館","url":"https://bubblan.tw/","publisher":{"@id":"https://bubblan.tw/#bade"},"inLanguage":"zh-Hant-TW"},{"@type":"WebPage","name":"桃園八德做臉推薦｜手工清粉刺・單次護膚 $1,088 起｜泡泡臉八德館","url":"https://bubblan.tw/","description":"桃園八德做臉、手工清粉刺，日間男女皆可預約，夜間限女性。泡泡臉八德館日間護膚單次 $1,088 起，粉刺較多推薦 $1,588 水油平衡護理。日間免訂金。21:00、22:00、23:00 開始僅提供水油平衡護理，總價 $2,500，以虛擬帳號匯款，訂金 $500 入帳後預約才成立。","about":{"@id":"https://bubblan.tw/#bade"},"inLanguage":"zh-Hant-TW"},{"@type":"OfferCatalog","@id":"https://bubblan.tw/#services","name":"八德館單次護膚","itemListElement":[{"@type":"Offer","price":1088,"priceCurrency":"TWD","url":"https://bubblan.tw/#service-1088","itemOffered":{"@type":"Service","name":"泡泡進階保濕","provider":{"@id":"https://bubblan.tw/#bade"},"description":"泡泡進階保濕 粉刺少，想定期保養 含手工清粉刺，以基礎清潔與補水保濕為主。 $1,088 約 50 分鐘 ","url":"https://bubblan.tw/#service-1088","image":"https://bubblan.tw/assets/v322/facial-1088-v2.webp"},"name":"泡泡進階保濕（日間）"},{"@type":"Offer","price":1588,"priceCurrency":"TWD","url":"https://bubblan.tw/#service-1588","itemOffered":{"@type":"Service","name":"水油平衡護理","provider":{"@id":"https://bubblan.tw/#bade"},"description":"水油平衡護理 粉刺、黑頭比較多 比泡泡進階保濕有更多時間手工清粉刺，搭配角質調理與水油平衡保養。 $1,588 約 90 分鐘 ","url":"https://bubblan.tw/#service-1588","image":"https://bubblan.tw/assets/v322/facial-1588-v2.webp"},"name":"水油平衡護理（日間）"},{"@type":"Offer","price":2288,"priceCurrency":"TWD","url":"https://bubblan.tw/#service-2288","itemOffered":{"@type":"Service","name":"極致膠原輪廓管理","provider":{"@id":"https://bubblan.tw/#bade"},"description":"約 100 分鐘，含手工清粉刺、膠原保養、手部保養、肩頸按摩與小臉撥筋。","url":"https://bubblan.tw/#service-2288","image":"https://bubblan.tw/assets/v322/facial-2288-v2.webp"},"name":"極致膠原輪廓管理（日間）"},{"@type":"Offer","name":"夜間水油平衡護理","price":2500,"priceCurrency":"TWD","url":"https://bubblan.tw/#night-care","itemOffered":{"@type":"Service","name":"水油平衡護理（夜間）","provider":{"@id":"https://bubblan.tw/#bade"},"description":"21:00、22:00、23:00 開始的夜間護膚限女性預約，僅提供水油平衡護理，夜間總價 NT$2,500。內容與一般時段的水油平衡護理相同，約 90 分鐘。訂金 $500 當次全額折抵，到店再付 $2,000。夜間不集點。"}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"$1,088 和 $1,588 都有清粉刺，怎麼選？","acceptedAnswer":{"@type":"Answer","text":"三項護膚都含手工清粉刺。粉刺少、想定期保養，選 $1,088 的泡泡進階保濕就好，整堂約 50 分鐘。 如果鼻頭、鼻翼或下巴的粉刺比較多，建議選 $1,588 的水油平衡護理。整堂約 90 分鐘，美容師能留更多時間仔細清理。"}},{"@type":"Question","name":"手工清粉刺會痛嗎？","acceptedAnswer":{"@type":"Answer","text":"每個人對力道的感受不同。如果妳怕痛，可以在開始前告訴美容師，過程中感到不舒服也請隨時說。"}},{"@type":"Question","name":"第一次做臉可以帶妝嗎？","acceptedAnswer":{"@type":"Answer","text":"只做臉可以帶妝來，已含卸妝清潔。單做 AI 肌膚檢測請素顏。同一天想兩項都做，預約時先用 LINE 跟我們確認安排。"}},{"@type":"Question","name":"男生可以預約嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，歡迎男生預約日間護膚，最晚可選 20:00。21:00、22:00、23:00 開始的夜間護膚限女性預約。"}},{"@type":"Question","name":"兩個人可以一起預約嗎？","acceptedAnswer":{"@type":"Answer","text":"請用 LINE 告訴我們兩位方便的日期和時段，我們會確認有沒有兩個同時段的空位。若已選好項目，也可以一起說。"}},{"@type":"Question","name":"預約要付訂金嗎？如何取消或改期？","acceptedAnswer":{"@type":"Answer","text":"日間護膚免訂金。當天預約請至少提前 3 小時。 21:00、22:00、23:00 開始的夜間護膚限女性預約，僅提供水油平衡護理，約 90 分鐘，不集點。總價 $2,500，預付訂金 $500，當次全額折抵，到店再付 $2,000。 確認時段後，我們會透過官方 LINE 提供虛擬帳號。請匯入 $500 訂金，款項入帳後，夜間預約才成立。 如需取消或改期，請儘早透過官方 LINE 通知我們。若臨時無法到店，雙方可協議保留訂金，供下次消費折抵。 若因未依約到店而產生額外必要費用，本館保留依法請求相關費用的權利。退款依相關法令辦理。"}},{"@type":"Question","name":"哪些膚況建議暫緩做臉？","acceptedAnswer":{"@type":"Answer","text":"痘痘嚴重發炎時，建議先由皮膚科評估，等狀況穩定後再安排做臉。 剛做完醫美，請依照施作醫師的術後照護建議，先向醫師確認何時可以做臉。"}},{"@type":"Question","name":"可以使用哪些付款方式？","acceptedAnswer":{"@type":"Answer","text":"現金 網銀 QR Code LINE QR Code 目前不收信用卡。 目前未提供 LINE Pay。"}},{"@type":"Question","name":"附近方便停車嗎？","acceptedAnswer":{"@type":"Answer","text":"店門口不能停車，但轉角附近有多處路邊停車格。 Google Maps 導航"}}]}]}</script><link rel="icon" href="data:,"><style>.movie{min-width:0;position:relative}
 .cinema{overflow:hidden;position:relative;isolation:isolate;border-radius:28px;background:#251a2b;box-shadow:0 20px 45px -22px #41263d78;aspect-ratio:16/9}
 .cinema video{display:block;width:100%;height:100%;object-fit:contain}
 .controls{position:absolute;inset:auto 0 0;display:flex;align-items:center;padding:45px 22px 18px;color:white;gap:15px;background:linear-gradient(transparent,rgba(28,14,29,.58))}
@@ -1883,7 +1884,138 @@ body:has(#analysis:not([hidden])) .dock a:last-child::before{width:24px;height:2
 #analysis .panel322{padding-inline:5px}
 #ai .aiLink{font-size:13px}
 }
-</style><style>@media(max-width:400px){.dock a:last-child{gap:3px;font-size:13px;white-space:nowrap}.dock a:last-child .ic{width:17px}}@media(max-width:344px){.dock a:last-child{font-size:12px}}</style></head><body id="top">
+</style><style>@media(max-width:400px){.dock a:last-child{gap:3px;font-size:13px;white-space:nowrap}.dock a:last-child .ic{width:17px}}@media(max-width:344px){.dock a:last-child{font-size:12px}}</style><style>
+.journey{display:flex;justify-content:space-between;position:relative;isolation:isolate;max-width:235px;margin:14px 0 18px}
+.journey:before{content:"";position:absolute;left:7%;right:7%;top:50%;border-top:1px dashed #baa2d1;z-index:-1}
+.journey i{display:grid;place-items:center;border:1px solid #d8c6ec;background:#f3ebfb;color:#8a67b4;width:36px;height:36px;border-radius:50%}
+.journey svg{width:20px;height:20px}
+.journey i:last-child{background:#fff0ce;color:#92601b;border-color:#e6c18d}
+.benefit-row{display:grid;grid-template-columns:1fr auto 3.2em;gap:clamp(10px,1.5vw,24px);align-items:center;padding:12px 0;border-top:1px solid #eadff3;font:500 16px/1.6 "Noto Sans TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums;color:#574568}
+.benefit-row strong{font-weight:600;color:#332545}
+.benefit-row b{background:#f1eafa;text-align:center;border-radius:10px;color:#643d91;font-weight:700;padding:3px 0}
+.afterdark{display:flex;align-items:flex-start;gap:7px;color:#604d70;font:500 14px/1.75 "Noto Sans TC","Microsoft JhengHei",sans-serif;padding-top:13px;border-top:1px solid #eadff3;text-wrap:pretty}
+.afterdark svg{flex:none;width:18px;height:18px;margin-top:3px;color:#8260a8}
+#rewards .points,#analysis .aticket{background:linear-gradient(134deg,#f6f0fd,#fff 55%,#fffbf4);border:1px solid #dfd1ed}
+#rewards .points h2,#analysis .aticket h3{font-size:clamp(20px,2vw,26px);line-height:1.5;margin:0 0 4px;color:#3a254c}
+#rewards .points .gift-note,#analysis .aticket .gift-note{font-size:15px;color:#685776;margin:0}
+@media(max-width:480px){.benefit-row{font-size:15px;gap:10px}.journey{max-width:210px}.afterdark{font-size:14px}}
+@media(max-width:365px){.benefit-row{font-size:14px;gap:6px;grid-template-columns:1fr auto 2.8em}#rewards .points h2,#analysis .aticket h3{font-size:18px}}
+</style><style>
+#promise .assureGrid{padding-block:45px;grid-template-columns:1fr 1.1fr;gap:5%}
+#promise .rules>div{grid-template-columns:42px 1fr;padding:12px 0;gap:14px;align-items:center}
+#promise .rules svg{grid-row:auto;width:42px;height:42px}
+#promise .rules b{font-size:clamp(15px,1.4vw,18px);font-weight:600}
+#needs .choose .guide-cost{font-size:21px;font-weight:700;color:#895717;font-variant-numeric:tabular-nums;white-space:nowrap}
+#needs .choose small{font-size:15px;color:#655472;min-height:0}
+#needs .unsure{flex-direction:row;gap:9px 14px;font-size:15px}
+#needs .unsure a{padding:2px 14px}
+#needs .choices{margin-top:22px}
+#needs .choose{gap:8px;padding-block:19px}
+#services .shared{order:0}
+#services .night-short{display:inline-flex;align-items:center;min-height:40px;color:#684693;font-weight:650;font-size:15px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#baa6ce}
+#services #night-care{display:grid;grid-template-columns:44px 1fr auto;gap:15px;align-items:center;padding:21px 26px;margin:18px 0 0;color:#47345d;border-radius:18px;background:linear-gradient(110deg,#f1eafa,#fbf8fe);border:1px solid #e3d8ef;scroll-margin-top:95px}
+#night-care .moon-badge{background:white;color:#775494;border-radius:50%;display:grid;place-items:center;width:44px;height:44px}
+.moon-badge svg{width:27px}
+#night-care h3{font-size:18px}#night-care strong{font-size:22px;color:#654087}
+#night-care p{font-size:15px;margin-top:3px;line-height:1.75;color:#574b66}
+#services .track{margin-top:14px}
+#rewards{padding-block:44px}
+#rewards .perk{background:linear-gradient(119deg,#f5edfe,#fff 54%,#fffaf1);border:1px solid #e4d7ee;border-radius:24px;display:grid;grid-template-columns:1.08fr 1fr;gap:5%;align-items:center;padding:36px 4%;box-shadow:0 9px 28px #36254d08}
+.perk .earn-care h2{font-size:clamp(24px,2.2vw,30px);margin-bottom:7px}
+.perk p{font-size:16px;line-height:1.7;color:#50435f}
+.perk .earn-care ul{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:18px 0 12px;padding:0}
+.perk .earn-care li{display:grid;justify-items:center;gap:3px;color:#4c355f;font-weight:600;font-size:16px}
+.perk .earn-care li+li{border-left:1px solid #ded0ea}
+.perk .earn-care li b{font-size:18px;color:#69438d}
+.perk .earn-care li i{font-style:normal;color:#b3864c;font-size:14px}
+#rewards small{display:block;font-size:14px;color:#62556c;line-height:1.65}
+#rewards #ai.add-scan{display:grid;grid-template-columns:1fr 25%;align-items:center;gap:6px 8px;background:none;padding:5px 0 5px 10%;border:none;border-left:1px solid #e5dced;border-radius:0;box-shadow:none}
+#rewards #ai h3{font-size:20px;margin-bottom:9px}
+#rewards #ai img{mix-blend-mode:multiply;width:100%;grid-row:1/3;grid-column:2}
+#rewards #ai strong{font-size:26px;color:#6a4290}
+#rewards #ai small{grid-column:1/-1}
+#rewards #ai .aiLink{margin:0;min-height:44px;font-size:15px;display:flex;align-items:center}
+#visit-info .visit-note{color:#58466b;margin:12px 0 16px;font-size:15px}
+#visit-info a[href^="tel:"]{min-height:44px;display:inline-flex;align-items:center}
+#faq summary svg{flex-shrink:0}
+@media(max-width:960px){
+ #needs .choose b{font-size:16px}#needs .choose small{font-size:14px}
+ #rewards .perk{gap:4%;padding:26px 3%}#rewards #ai.add-scan{padding-left:7%}
+}
+@media(max-width:780px){
+ #promise .assureGrid{grid-template-columns:1fr;padding-block:32px;gap:10px}
+ #promise .quote h2{font-size:clamp(22px,6.1vw,29px)}
+ #promise .quote h3{font-size:24px;margin:3px 0 12px}
+ #promise .rules>div{padding:9px 0;gap:12px;grid-template-columns:35px 1fr}
+ #promise .rules svg{width:35px;height:35px;padding:7px}
+ #promise .rules{width:min(100%,385px);margin:auto}
+ #needs .choices{grid-template-columns:1fr;gap:10px;margin:18px auto 0;max-width:510px}
+ #needs .choose{display:grid;grid-template-columns:36px 1fr auto 17px;text-align:left;gap:9px;padding:13px 12px;align-items:center}
+ #needs .choose .drawing{width:35px;height:35px}
+ #needs .choose .guide-cost{font-size:18px}
+ #needs .unsure{margin-top:14px}
+ #services .night-short{font-size:14px;min-height:40px}
+ #services #night-care{grid-template-columns:1fr auto;gap:6px 9px;padding:15px 17px;margin-top:12px}
+ #night-care .moon-badge{display:none}#night-care>div:nth-child(2){display:contents}
+ #night-care h3{grid-row:1;font-size:15px}#night-care strong{font-size:16px;grid-row:1}
+ #night-care p{grid-column:1/-1;margin-top:0;font-size:14px}
+ #rewards{padding-block:30px}
+ #rewards .perk{grid-template-columns:1fr;gap:18px;padding:23px 20px}
+ #rewards #ai.add-scan{padding:17px 0 0;border-top:1px solid #e5dced;border-left:0;gap:2px 5px}
+ #rewards #ai h3{font-size:18px;margin-bottom:4px}#rewards #ai strong{font-size:23px}
+ #rewards p{font-size:15px}#rewards .earn-care li{font-size:15px}
+ .perk .earn-care ul{margin:12px 0}#rewards .earn-care .kicker{margin-bottom:6px}
+ #rewards .earn-care h2{font-size:22px}
+ #visit-info .visit-note{font-size:14px}
+ #services .track{margin-top:1px}
+}
+@media(max-width:600px){
+ #promise .quote h2 br{display:none}#promise .quote h2{font-size:clamp(19px,5.55vw,25px)}
+ #needs,#services,#space,#faq,#visit-info{padding-block:32px}
+ #services .shared{font-size:14px}
+ #needs .choose b{font-size:15px}
+ #needs .choose small{font-size:13px}
+ #needs .choose .guide-cost{font-size:17px}
+ #needs .choose .ic{width:17px}
+ #needs .unsure{font-size:14px;gap:7px}
+ #needs .unsure a{font-size:14px}
+ #services .night-short{min-height:38px}
+ .hero .intro .eyeline{display:flex}
+ .hero .intro .copy .credit{font-size:14px}
+ #services #night-care p br{display:none}
+}
+@media(max-width:370px){
+ #needs .choose{grid-template-columns:29px 1fr auto 14px;gap:6px;padding:11px 8px}
+ #needs .choose .drawing{width:29px;height:29px}#needs .choose b{font-size:14px}
+ #needs .choose .guide-cost{font-size:16px}
+ #services #night-care{padding:13px 11px;gap:6px}
+ #night-care h3,#night-care strong{font-size:14px}
+ #rewards .perk{padding:20px 14px}#needs .unsure a{padding:2px 10px}
+ #services .shared{font-size:13px}
+}
+@media(max-height:620px) and (max-width:600px){
+ .hero .intro .eyeline{font-size:12px}
+ .hero .intro .copy .credit{font-size:13px}
+}
+.hero .copy h1 .eyeline{font-family:var(--sans);line-height:1.55;margin-bottom:14px}
+.hero .copy h1{margin-top:0}
+#services #night-care p br{display:block}
+#rewards .perk small{font-size:14px}
+@media(max-width:600px){
+ .hero .copy h1 .eyeline{margin-bottom:8px}
+ #services #night-care p{font-size:clamp(13px,3.55vw,15px)}
+ #rewards .earn-care p{font-size:15px;text-wrap:pretty}
+ #rewards .add-scan small{font-size:13px}
+}
+@media(max-width:360px){
+ #services #night-care p br{display:none}
+ #services #night-care p{text-wrap:pretty}
+}
+@media(max-height:620px) and (max-width:600px){
+ .hero .intro .copy h1 .eyeline{margin-bottom:4px}
+}
+
+</style><style>.split500{display:block;font-weight:700;color:#543673;text-wrap:pretty}.more500{display:inline-flex;min-height:40px;align-items:center;color:#69478d;text-decoration:underline;text-underline-offset:4px}#policy500{scroll-margin-top:90px}#policy500 p{line-height:1.85;text-wrap:pretty}#policy500 br{display:block;content:"";margin-top:.5em} #night-care strong{white-space:nowrap}</style></head><body id="top">
 <header><div class="wrap head"><a class="brand" href="#top">
       <img src="/assets/v322/b2805c6a54b76d.png" alt="泡泡臉">
       <span>泡泡臉八德館<small>BUBBLAN</small></span>
@@ -1901,21 +2033,20 @@ body:has(#analysis:not([hidden])) .dock a:last-child::before{width:24px;height:2
 <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="wrap intro">
 <div class="copy">
-<div class="eyeline">桃園八德｜預約制護膚空間</div>
-<h1>留一點時間，<br>好好照顧自己。</h1>
-<p>今天，換妳躺下來休息一下。</p>
+<h1><span class="eyeline">桃園八德做臉・手工清粉刺</span>留一點時間，<br>好好照顧自己。</h1>
+<p>讓定期保養，成為妳對自己的投資。</p>
 <ul class="hero-policy-tags is-shining" aria-label="消費方式">
         <li>單次消費</li>
         <li>不綁課</li>
         <li>不儲值</li>
       </ul>
-<a class="btn main" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>先加 LINE・領 $100 體驗金</a>
-<p class="credit">首次加入即可領取，做臉結帳直接折抵。</p>
+<a class="btn main" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>LINE 詢問可預約時間</a>
+<p class="credit">日間免訂金，21:00 起限女性，訂金 $500。</p>
 <div class="shortcuts"><a class="more" href="#services">查看護膚項目 <strong>$1,088 起</strong> <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a><a href="#visit-info" class="visit"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg>來店資訊</a></div>
 </div><div class="movie">
 <div class="cinema" id="screen">
 <div class="terms" id="massage-info" hidden><div>肩頸按摩僅限<br><strong>$2,288</strong> 護膚項目</div></div>
-<div class="footage"><video id="film" autoplay muted loop playsinline preload="auto" aria-label="泡泡臉護膚情境短片，含面膜刷敷與肩頸按摩。AI 情境示意。" poster="/assets/v322/f133cc804ebdd7.jpg" src="/assets/v322/db3e94ae20bf51.mp4"></video>
+<div class="footage"><video id="film" autoplay muted loop playsinline preload="metadata" aria-label="泡泡臉護膚情境短片，含面膜刷敷與肩頸按摩。AI 情境示意。" poster="/assets/v322/f133cc804ebdd7.jpg"><source media="(max-width: 780px)" src="/assets/v322/spa-mobile-v2.mp4" type="video/mp4"><source src="/assets/v322/db3e94ae20bf51.mp4" type="video/mp4"></video>
 <div class="controls">
 <button type="button" id="sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9H7L12 5V19L7 15H3Z"/><path id="wave" d="M16 10l5 5m0-5-5 5"/></svg><span>開啟音樂</span></button>
 <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -1929,84 +2060,83 @@ body:has(#analysis:not([hidden])) .dock a:last-child::before{width:24px;height:2
 <div class="quote">
 <h2>只是想做個臉，<br>不想被推銷。</h2>
 <h3>我們懂。<svg viewBox="0 0 160 16" aria-hidden="true"><path d="M4 12Q64 -2 154 7Q86 3 44 14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.3"/></svg></h3>
-<p>妳可以只來一次，也可以喜歡再來。</p>
+
 </div>
 <div class="rules">
-<div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v15H3z M7 3v6M17 3v6M3 11h18M9 16l2 2 4-4"/></svg><b>不用先選課程</b><p>先約時間，到店看過膚況再決定。</p></div>
-<div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h4l3-2h4c3 0 3 4 0 4H9m6 0 4-3c3-2 4 1 2 3l-7 5H7l-4-2M12 9c-9-6-1-8 0-5 2-3 9-1 0 5Z"/></svg><b>產品不主動推銷</b><p>妳有興趣問，我們才介紹。</p></div>
-<div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h10l8 8-9 9-9-9zM9 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg><b>價格透明</b><p>單次結帳，不用包課，也不會做到一半再加價。</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v15H3z M7 3v6M17 3v6M3 11h18M9 16l2 2 4-4"/></svg><b>日間護膚，到店看過膚況再選</b></div>
+<div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h4l3-2h4c3 0 3 4 0 4H9m6 0 4-3c3-2 4 1 2 3l-7 5H7l-4-2M12 9c-9-6-1-8 0-5 2-3 9-1 0 5Z"/></svg><b>妳有興趣問，我們才介紹產品</b></div>
+<div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h10l8 8-9 9-9-9zM9 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg><b>價格公開，過程中不臨時加價</b></div>
 </div></div>
 </section>
 <section id="needs" class="pad pale"><div class="wrap center">
 <div class="kicker">選擇指南</div>
-<h2>先看妳現在最在意什麼</h2><p>點選妳的需求，直接看對應的護膚項目。</p>
-<div class="choices"><button class="choose" aria-pressed="false" aria-controls="serviceTrack" data-i="0"><svg viewBox="0 0 58 56" class="drawing" aria-hidden="true"><path d="M29 5C26 16 14 25 14 35a15 15 0 0 0 30 0C44 25 32 15 29 5ZM21 35q0 7 7 8M46 5q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8Z"/></svg><span><b>肌膚乾、粉刺少</b><small>洗完臉緊繃，底妝容易卡粉</small></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button><button class="choose" aria-pressed="false" aria-controls="serviceTrack" data-i="1"><svg viewBox="0 0 58 56" class="drawing" aria-hidden="true"><path d="M5 32q8-3 15 0c4 2 2 14 9 14s5-12 9-14q6-3 15 0M5 39q6-3 11 0m26 0q6-3 11 0M29 22v14m-4-4 4 5 4-5M17 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M34 10a4 4 0 1 1-8 0 4 4 0 1 1 8 0M46 22a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg><span><b>粉刺、黑頭多</b><small>鼻頭、下巴摸起來有小顆粒</small></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button><button class="choose" aria-pressed="false" aria-controls="serviceTrack" data-i="2"><svg viewBox="0 0 58 56" class="drawing" aria-hidden="true"><path d="M11 14Q9 37 28 48c2 1 19-10 19-28M17 25q4 0 6-2m12 0q3 2 6 1M26 37q3 2 7 0M4 28q1 14 13 22M4 28l-3 7m3-7 5 5M53 28q-1 14-12 22M53 28l3 7m-3-7-5 5M37 3q0 9 8 9-8 0-8 8 0-8-8-8 8 0 8-9Z"/></svg><span><b>在意臉部輪廓</b><small>想做小臉撥筋、放鬆肩頸</small></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div>
-<div class="unsure"><div class="ask322"><strong>預約免訂金。當天預約請至少提前 3 小時。</strong><span>「我想約平日傍晚做臉，請問哪天有空？」</span></div><a href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>用 LINE 問可約時間</a></div>
+<h2>妳現在最在意什麼？</h2><p>依照妳的需求，挑一項看看。</p>
+<div class="choices"><button class="choose" aria-pressed="false" aria-controls="serviceTrack" data-i="0"><svg viewBox="0 0 58 56" class="drawing" aria-hidden="true"><path d="M29 5C26 16 14 25 14 35a15 15 0 0 0 30 0C44 25 32 15 29 5ZM21 35q0 7 7 8M46 5q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8Z"/></svg><span><b>粉刺少，想定期保養</b><small>泡泡進階保濕</small></span><strong class="guide-cost">$1,088</strong><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button><button class="choose" aria-pressed="false" aria-controls="serviceTrack" data-i="1"><svg viewBox="0 0 58 56" class="drawing" aria-hidden="true"><path d="M5 32q8-3 15 0c4 2 2 14 9 14s5-12 9-14q6-3 15 0M5 39q6-3 11 0m26 0q6-3 11 0M29 22v14m-4-4 4 5 4-5M17 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M34 10a4 4 0 1 1-8 0 4 4 0 1 1 8 0M46 22a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg><span><b>粉刺、黑頭比較多</b><small>水油平衡護理</small></span><strong class="guide-cost">$1,588</strong><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button><button class="choose" aria-pressed="false" aria-controls="serviceTrack" data-i="2"><svg viewBox="0 0 58 56" class="drawing" aria-hidden="true"><path d="M11 14Q9 37 28 48c2 1 19-10 19-28M17 25q4 0 6-2m12 0q3 2 6 1M26 37q3 2 7 0M4 28q1 14 13 22M4 28l-3 7m3-7 5 5M53 28q-1 14-12 22M53 28l3 7m-3-7-5 5M37 3q0 9 8 9-8 0-8 8 0-8-8-8 8 0 8-9Z"/></svg><span><b>在意輪廓，想放鬆肩頸</b><small>極致膠原輪廓管理</small></span><strong class="guide-cost">$2,288</strong><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div>
+<div class="unsure"><span>還不確定怎麼選？</span><a href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>LINE 問問美容師</a></div>
 </div></section>
 <section id="services" class="pad"><div class="wrap">
 <div class="sectionHead"><div><h2>護膚項目與價格</h2></div>
 <button class="btn compare" id="compare" aria-controls="table" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4H20V20H4Z M4 9h16M10 4v16M4 14h16"/></svg><span>比較三項</span></button></div>
-<p class="shared"><b>三項皆含手工清粉刺。</b>時間依當天膚況略有調整。</p><aside id="night-care" style="background:#f7f3fc;color:#4a3866;border-left:3px solid #8864b2;padding:13px 16px;margin:14px 0 20px;line-height:1.75;border-radius:0 12px 12px 0;font-size:16px"><strong>夜間限定｜水油平衡護理　NT$2,500</strong><br>21:00、22:00、23:00 僅提供此項護理。內容同日間 $1,588 方案，約 90 分鐘。</aside>
-<div id="table" hidden><div class="row"><b>護膚項目</b><b>單次價格</b><b>時間</b><b>保養重點</b></div><a class="row" href="#service-1088"><b>泡泡進階保濕</b><strong>$1,088</strong><span>約 50 分鐘</span><small>補水保濕、簡單保養</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><a class="row" href="#service-1588"><b>水油平衡護理</b><strong>$1,588</strong><span>約 90 分鐘</span><small>加長粉刺清潔時間、調理角質</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><a class="row" href="#service-2288"><b>極致膠原輪廓管理</b><strong>$2,288</strong><span>約 100 分鐘</span><small>含手部保養、肩頸按摩，再加小臉撥筋</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></div>
+<p class="shared"><b>三項都含手工清粉刺</b>，時間依膚況略有調整。<br>粉刺多，建議選 <b>$1,588</b>，留更多時間仔細清理。</p><a class="night-short" href="#night-care">☾　21:00 起限女性・$2,500 ↓</a>
+<div id="table" hidden><div class="row"><b>護膚項目</b><b>單次價格</b><b>時間</b><b>保養重點</b></div><a class="row" href="#service-1088"><b>泡泡進階保濕</b><strong>$1,088</strong><span>約 50 分鐘</span><small>粉刺少，定期清潔保濕</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><a class="row" href="#service-1588"><b>水油平衡護理</b><strong>$1,588</strong><span>約 90 分鐘</span><small>粉刺多，留更多時間手工清粉刺</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><a class="row" href="#service-2288"><b>極致膠原輪廓管理</b><strong>$2,288</strong><span>約 100 分鐘</span><small>含手部保養、肩頸按摩，再加小臉撥筋</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></div>
 <div class="arrows"><span class="gesture"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M7 7l-5 5 5 5M17 7l5 5-5 5"/></svg>左右滑動查看</span><button id="prev" aria-label="上一項護膚"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12H4m6-6-6 6 6 6"/></svg></button><span id="pos" aria-live="polite">1 / 3</span><button id="next" aria-label="下一項護膚"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div>
 <div class="track" id="serviceTrack" tabindex="0" aria-label="三項護膚服務，左右滑動查看"><article class="slide" aria-labelledby="service-1088">
-        <img src="/assets/v322/a13631bf292885.webp" width="960" height="600" alt="美容師用滴管將保濕精華滴在躺著的顧客臉頰上" decoding="async">
+        <img src="/assets/v322/facial-1088-v2.webp" width="960" height="600" alt="泡泡進階保濕示意，短髮女性微笑，臉頰上有一滴精華" decoding="async">
         <div class="slide-body">
           <h3 id="service-1088" tabindex="-1">泡泡進階保濕</h3>
-          <p class="slide-need">乾燥、缺水、粉刺較少</p>
-          <p class="slide-detail">補水保濕、簡單保養</p>
+          <p class="slide-need">粉刺少，想定期保養</p>
+          <p class="slide-detail">以清潔、補水保濕為主，<br>也會依膚況手工清粉刺。</p>
           <div class="cost"><p class="slide-price"><span>$</span>1,088</p>
           <p class="slide-time">約 50 分鐘</p></div>
           <p class="slide-extra" aria-hidden="true"></p>
           <a class="btn secondary slide-line" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener" aria-label="用 LINE 詢問這項護膚：泡泡進階保濕"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>用 LINE 詢問這項護膚</a>
         </div>
       </article><article class="slide" aria-labelledby="service-1588">
-        <img src="/assets/v322/14946357634247.webp" width="960" height="600" alt="美容師用面膜刷為顧客敷面膜" decoding="async">
+        <img src="/assets/v322/facial-1588-v2.webp" width="960" height="600" alt="水油平衡護理示意，美容師用軟刷為男性顧客清潔臉頰" decoding="async">
         <div class="slide-body">
           <h3 id="service-1588" tabindex="-1">水油平衡護理</h3>
           <p class="slide-need">粉刺、黑頭比較多</p>
-          <p class="slide-detail">給清潔與粉刺處理更多時間，<br>搭配角質調理、水油平衡。</p>
+          <p class="slide-detail">留更多時間手工清粉刺，<br>搭配角質調理與水油平衡保養。</p>
           <div class="cost"><p class="slide-price"><span>$</span>1,588</p>
           <p class="slide-time">約 90 分鐘</p></div>
           <p class="slide-extra" aria-hidden="true"></p>
           <a class="btn secondary slide-line" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener" aria-label="用 LINE 詢問這項護膚：水油平衡護理"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>用 LINE 詢問這項護膚</a>
         </div>
       </article><article class="slide" aria-labelledby="service-2288">
-        <img src="/assets/v322/246286abd3ff9e.webp" width="960" height="600" alt="美容師用雙手按摩顧客的下顎線" decoding="async">
+        <img src="/assets/v322/facial-2288-v2.webp" width="960" height="600" alt="極致膠原輪廓管理示意，美容師沿著熟齡女性的下顎線按摩" decoding="async">
         <div class="slide-body">
           <h3 id="service-2288" tabindex="-1">極致膠原輪廓管理</h3>
           <p class="slide-need">想更享受，也在意輪廓與緊緻</p>
-          <p class="slide-detail">膠原保養、輪廓調理、小臉撥筋</p>
+          <p class="slide-detail">膠原保養與輪廓調理</p>
           <div class="cost"><p class="slide-price"><span>$</span>2,288</p>
           <p class="slide-time">約 100 分鐘</p></div>
           <p class="slide-extra">含手部保養＋肩頸按摩＋<wbr>小臉撥筋</p>
           <a class="btn secondary slide-line" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener" aria-label="用 LINE 詢問這項護膚：極致膠原輪廓管理"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>用 LINE 詢問這項護膚</a>
         </div>
       </article></div>
+<aside id="night-care" tabindex="-1"><div class="moon-badge" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 18A11 11 0 0 1 10 4a11 11 0 1 0 13 14Z"/><path d="M20 3v8m-4-4h8"/></svg></div><div><h3>夜間水油平衡護理</h3><p><b>限女性預約</b>｜21:00、22:00、23:00<br>約 90 分鐘，不集點。<br>內容同日間 $1,588 方案。<span class="split500">訂金 $500 當次全額折抵，到店再付 $2,000。<br>時段確認後由官方 LINE 提供虛擬帳號，訂金入帳後預約才成立。</span><a href="#policy500" class="more500">訂金、取消與改期說明</a></p></div><strong>總價 $2,500</strong></aside>
 
 
 </div></section>
 <section id="space" class="pad pale"><div class="wrap duo">
 <div class="gallery"><button class="photo" aria-label="放大店內照片"><img id="place" src="/assets/v322/63ac2ac5b78ae4.webp" alt="泡泡臉八德館店內實景，有紫色隔簾與兩張美容床"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></span></button>
 <div class="caption">泡泡臉八德館・店內實景</div></div>
-<div class="staff"><div class="kicker">店內空間與團隊</div><h2>在這裡照顧妳的人</h2><p>先聊聊最近的膚況，也讓我們知道，這次妳最想多花點時間照顧哪裡。</p>
-<article><h3>Sophia <small>八德館主理人</small></h3><p>第一次做臉，不知道怎麼選？Sophia 會和妳一起看膚況，說明每項保養的差別，讓妳自在決定。</p><small>美容丙級技術士・iCAP 肌膚管理訓練合格<br>iCAP 芳香調理課程 90 小時結訓合格</small></article>
+<div class="staff"><div class="kicker">店內空間與團隊</div><h2>在這裡照顧妳的人</h2><p>今天想多清理鼻頭，還是想讓肩頸放鬆一下？</p>
+<article><h3>Sophia <small>八德館主理人</small></h3><p>第一次做臉，Sophia 會陪妳看膚況，把每項保養的差別說清楚。</p><small>美容丙級技術士・iCAP 肌膚管理訓練合格<br>iCAP 芳香調理課程 90 小時結訓合格</small></article>
 <article><h3>琪琪 <small>共同主理人／美容師／按摩師</small></h3><p>琪琪在意每個清潔細節，也關心妳躺下來的感受。力道想再輕一點，隨時都可以告訴她。</p><small>完成日本 Skincare Consultant Teacher 肌膚照護顧問教師級研修</small></article>
 </div></div>
 </section>
 <dialog id="zoom" aria-label="實景照片"><button id="close" aria-label="關閉照片"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button><img alt=""></dialog>
-<section class="pad" id="rewards" aria-label="來店集點與加購"><div class="wrap benefits">
-<article class="points"><div class="kicker">來店集點</div><h2>單次做臉，也能慢慢集點</h2>
-<div class="earn">$1,088／$1,588 <b>每次 1 點</b></div>
-<div class="earn">$2,288 <b>每次 2 點</b></div>
-<p class="redeem"><b>集滿 4 點</b> 換 AI 肌膚檢測一次<span>（價值 $588）</span></p></article>
-<article id="ai"><div><h2>AI 肌膚檢測</h2>
-<p>當日做臉加購</p><div class="scanCost"><b>＋$100</b><span>原價 $588／人</span></div>
-<a href="https://ai.bubblan.tw/" class="aiLink">了解 AI 肌膚檢測 →</a></div><img src="/assets/v322/3aee47d7fbf395.jpg" alt="泡泡臉 AI 肌膚檢測機台"><p class="prep322">單做檢測請素顏。想和做臉安排在同一天，預約時請先用 LINE 確認流程。</p></article></div></section>
+<section class="pad" id="rewards" aria-label="來店集點與加購"><div class="wrap"><div class="perk">
+<div class="earn-care"><div class="kicker">日間護膚集點</div><h2>定期保養的小回饋</h2>
+<p>集滿 <b>4 點</b>，免費兌換 <b>AI 肌膚檢測 1 次</b><span style="white-space:nowrap">（價值 $588）</span></p>
+<ul><li><span>$1,088</span><b><i aria-hidden="true">✦</i> 1 點</b></li><li><span>$1,588</span><b><i aria-hidden="true">✦</i> 2 點</b></li><li><span>$2,288</span><b><i aria-hidden="true">✦</i> 3 點</b></li></ul><small>每次依日間課程集點，夜間護膚不集點。</small></div>
+<div id="ai" class="add-scan"><div><h3>想先了解自己的膚況？</h3><p>當日做臉加購 AI 肌膚檢測</p><strong>＋$100</strong></div><img loading="lazy" src="/assets/v322/3aee47d7fbf395.jpg" alt="泡泡臉 AI 肌膚檢測機台"><a href="https://ai.bubblan.tw/" class="aiLink">了解 AI 肌膚檢測 →</a><small>單做請素顏，加購請先用 LINE 確認。</small></div>
+</div></div></section>
 <section class="pad" id="faq"><div class="wrap qgrid">
 <div><div class="kicker">第一次來之前</div><h2>妳可能想先問的事</h2>
 <a href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener" class="more">還有疑問？用 LINE 詢問 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></div>
-<div class="faq"><details><summary>兩個人可以一起預約嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>請用 LINE 告訴我們兩位方便的日期和時段，我們會確認有沒有兩個同時段的空位。若已選好項目，也可以一起說。</p></div></details><details><summary>預約需要訂金嗎？臨時要改期怎麼辦？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>預約不需要付訂金。當天預約請至少提前 3 小時。21:00、22:00、23:00 開始的預約僅提供水油平衡護理，夜間總價 NT$2,500。<br>若要改期，請用 LINE 告訴我們原預約時間和想改的時段，方便我們查詢空位。</p></div></details><details><summary>來店前要先卸妝嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>只做臉可以帶妝來，已含卸妝清潔。單做 AI 肌膚檢測請素顏。同一天想兩項都做，預約時先用 LINE 跟我們確認安排。</p></div></details><details><summary>手工清粉刺會痛嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>每個人對力道的感受不同。如果妳怕痛，可以在開始前告訴美容師，過程中感到不舒服也請隨時說。</p></div></details><details><summary>男生可以預約嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>可以，男生也可以預約護膚服務。</p></div></details><details><summary>痘痘正在嚴重發炎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>建議先由皮膚科評估，等狀況穩定後再安排做臉。</p></div></details><details><summary>剛做完醫美可以嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>請先依照施作醫師的術後照護建議。何時可以做臉，也請先向醫師確認，再安排預約。</p></div></details><details><summary>付款方式<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>
+<div class="faq"><details><summary>$1,088 和 $1,588 都有清粉刺，怎麼選？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>三項護膚都含手工清粉刺。粉刺少、想定期保養，選 $1,088 的泡泡進階保濕就好，整堂約 50 分鐘。<br>如果鼻頭、鼻翼或下巴的粉刺比較多，建議選 $1,588 的水油平衡護理。整堂約 90 分鐘，美容師能留更多時間仔細清理。</p></div></details><details><summary>手工清粉刺會痛嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>每個人對力道的感受不同。如果妳怕痛，可以在開始前告訴美容師，過程中感到不舒服也請隨時說。</p></div></details><details><summary>第一次做臉可以帶妝嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>只做臉可以帶妝來，已含卸妝清潔。單做 AI 肌膚檢測請素顏。同一天想兩項都做，預約時先用 LINE 跟我們確認安排。</p></div></details><details><summary>男生可以預約嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>可以，歡迎男生預約日間護膚，最晚可選 20:00。21:00、22:00、23:00 開始的夜間護膚限女性預約。</p></div></details><details><summary>兩個人可以一起預約嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>請用 LINE 告訴我們兩位方便的日期和時段，我們會確認有沒有兩個同時段的空位。若已選好項目，也可以一起說。</p></div></details><details id="policy500"><summary>預約要付訂金嗎？如何取消或改期？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>日間護膚免訂金。當天預約請至少提前 3 小時。<br>21:00、22:00、23:00 開始的夜間護膚限女性預約，僅提供水油平衡護理，約 90 分鐘，不集點。總價 $2,500，預付訂金 $500，當次全額折抵，到店再付 $2,000。<br>確認時段後，我們會透過官方 LINE 提供虛擬帳號。請匯入 $500 訂金，款項入帳後，夜間預約才成立。<br>如需取消或改期，請儘早透過官方 LINE 通知我們。若臨時無法到店，雙方可協議保留訂金，供下次消費折抵。<br>若因未依約到店而產生額外必要費用，本館保留依法請求相關費用的權利。退款依相關法令辦理。</p></div></details><details><summary>哪些膚況建議暫緩做臉？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>痘痘嚴重發炎時，建議先由皮膚科評估，等狀況穩定後再安排做臉。<br>剛做完醫美，請依照施作醫師的術後照護建議，先向醫師確認何時可以做臉。</p></div></details><details><summary>可以使用哪些付款方式？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>
         <ul class="payment-methods">
           <li>現金</li>
           <li>網銀 QR Code</li>
@@ -2014,14 +2144,14 @@ body:has(#analysis:not([hidden])) .dock a:last-child::before{width:24px;height:2
         </ul>
         <p class="payment-note">目前不收信用卡。</p>
         <p class="payment-note">目前未提供 LINE Pay。</p>
-      </div></details><details><summary>停車方便嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>店門口不能停車，但轉角附近有多處路邊停車格。</p>
+      </div></details><details><summary>附近方便停車嗎？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div><p>店門口不能停車，但轉角附近有多處路邊停車格。</p>
         <a class="btn secondary parking-map" href="https://maps.app.goo.gl/2h9GzXbw1Z3kncSu6" target="_blank" rel="noopener">Google Maps 導航</a>
       </div></details></div></div></section>
 <section class="pad pale" id="visit-info"><div class="wrap last">
 <div><div class="kicker">來店資訊</div><h2>泡泡臉八德館</h2>
-<p><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg>桃園市八德區廣興五街53號</p><p><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2"/></svg><span>週六公休｜其餘時間採預約制<br>當天預約請至少提前 3 小時<br>21:00 起僅提供水油平衡護理，總價 $2,500</span></p><p><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l1 5-3 2q2 5 7 7l2-3 5 1v4c0 5-16 1-18-13q0-3 2-3Z"/></svg><a href="tel:0986239526">0986-239-526</a></p></div>
-<div class="book"><h3>第一次預約，很簡單</h3><ol class="steps"><li><span aria-hidden="true">1</span>加入泡泡臉八德館官方 LINE</li><li><span aria-hidden="true">2</span>告訴我們方便的日期和時段</li><li><span aria-hidden="true">3</span>確認時間，到店再一起選護膚項目</li></ol>
-<div class="actions"><a class="btn main" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>LINE 詢問／預約</a><a class="btn" href="https://maps.app.goo.gl/2h9GzXbw1Z3kncSu6" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg>Google Maps 導航</a></div>
+<p><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg>桃園市八德區廣興五街53號</p><p><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2"/></svg><span>週六公休｜其餘時間採預約制<br>當天預約請至少提前 3 小時<br>夜間 21:00、22:00、23:00（限女性）<br>水油平衡護理總價 $2,500，含訂金 $500</span></p><p><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l1 5-3 2q2 5 7 7l2-3 5 1v4c0 5-16 1-18-13q0-3 2-3Z"/></svg><a href="tel:0986239526">0986-239-526</a></p></div>
+<div class="book"><h3>第一次預約，很簡單</h3><ol class="steps"><li><span aria-hidden="true">1</span>加入泡泡臉八德館官方 LINE</li><li><span aria-hidden="true">2</span>提供日期和時段，等待店家回覆</li><li><span aria-hidden="true">3</span>夜間請匯款至虛擬帳號，訂金 $500 入帳後才成立</li></ol>
+<div class="visit-note">日間護膚免訂金，可到店再選。</div><div class="actions"><a class="btn main" href="https://lin.ee/nVp3FHX" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11c0 4.4-4 8-9 8H9l-5 3 1-5a7.6 7.6 0 0 1-2-6c0-4.5 4-8 9-8s9 3.5 9 8Z M8 11h.2M12 11h.2M16 11h.2"/></svg>LINE 詢問／預約</a><a class="btn" href="https://maps.app.goo.gl/2h9GzXbw1Z3kncSu6" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg>Google Maps 導航</a></div>
 </div></div></section>
 </main>
 <footer><div class="wrap"><div><a href="https://www.instagram.com/bubblan_53/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/share/1EwEmAwMHY/" target="_blank" rel="noopener">Facebook</a><a href="https://bubblan.tw/privacy/">隱私權政策</a><a href="#top">回到頂部 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></div>
@@ -2158,20 +2288,16 @@ function revealService(n){
  const target=n<0?one('#services h2'):cards[n].querySelector('h3');
  target.setAttribute('tabindex','-1');
  target.focus({preventScroll:true});
- const top=one('header').offsetHeight+8,room=innerHeight-top-one('.dock').offsetHeight-9;
+ const top=one('header').offsetHeight+8;
  const title=one('.sectionHead').getBoundingClientRect().top;
- const controls=arrows.hidden?title:arrows.getBoundingClientRect().top;
- const card=cards[Math.max(0,n)];
- const end=card.querySelector('.slide-line').getBoundingClientRect().bottom;
- const anchor=end-title<=room+3?title:controls;
- window.scrollTo({top:scrollY+anchor-top,behavior:behavior()});
+ window.scrollTo({top:scrollY+title-top,behavior:behavior()});
 }
 choices.forEach((el,i)=>el.onclick=()=>revealService(i));
 all('a[href^="#service-"]').forEach(a=>a.onclick=e=>{
  e.preventDefault();
  revealService(cards.indexOf(document.getElementById(a.hash.slice(1)).closest('article')));
 });
-all('a[href="#services"]').forEach(a=>a.onclick=e=>{e.preventDefault();revealService(selected)});
+all('a[href="#services"]').forEach(a=>a.onclick=e=>{e.preventDefault();revealService(-1)});
 
 function setCompare(open){
  one('#table').hidden=!open;
@@ -2225,4 +2351,4 @@ function entry(){
  if(k==='services')revealService(-1)
 }
 addEventListener('load',entry);addEventListener('hashchange',entry)
-</script></body></html>
+</script><script>document.querySelector(".more500").addEventListener("click",function(){document.getElementById("policy500").open=true});if(location.hash==="#policy500")document.getElementById("policy500").open=true;</script></body></html>
