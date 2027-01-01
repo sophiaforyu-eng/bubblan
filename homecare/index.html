@@ -2349,7 +2349,12 @@ body:has(#trial[open]){overflow:hidden}
 #trial label.item:has(:checked){border-color:#8156ad;background:#f8f3ff}
 #trial label.item:has(:disabled){opacity:.54;cursor:default}
 #trial input[type=checkbox]{accent-color:#6a4093;flex:0 0 19px;width:19px;height:19px;margin:0}
-#trial img{width:36px;height:44px;object-fit:contain;flex-shrink:0;margin:0}
+#trial .thumb{width:36px;height:44px;flex:none;display:grid;grid-template:100% / 100%;place-items:center;overflow:hidden}
+#trial .thumb img{width:100%;height:100%;object-fit:contain;margin:0;min-height:0;mix-blend-mode:multiply}
+#trial .thumb.meal-tea img,#trial .thumb.meal-soup img{height:auto;aspect-ratio:1}
+#trial .thumb.meal-tea img{transform:scale(1.65);clip-path:inset(22% 20% 20% 20%)}
+#trial .thumb.meal-soup img{transform:translate(20%,8%) scale(1.95);clip-path:inset(18% 41% 28% 17%)}
+#trial .thumb.pig img{transform:translateY(-4%) scale(1.2)}
 #trial .foot{padding:12px 24px 16px;box-shadow:0 -3px 14px #492d680b;border-top:1px solid #eee6f5;background:white}
 #trial .foot button{padding:12px 8px;background:#694594;color:white;font-weight:700;border:none;border-radius:13px;width:100%;min-height:48px}
 #trial .foot button:disabled{background:#ece7f2;color:#675a74;cursor:default}
@@ -2386,7 +2391,7 @@ body:has(#trial[open]){overflow:hidden}
 #trial .back,#trial .changeTime,#trial #manualTrial{color:#684090;font-weight:700;text-decoration:underline;text-underline-offset:3px;border:none;background:transparent;padding:8px 0;min-height:42px}
 #trial #manualTrial{font-weight:500}
 #trial .foot button.direct{background:#12714c}
-@media(max-width:560px){#trial .list{grid-template-columns:1fr}#trial .t-top,#trial .steps,#trial .foot{padding:14px 16px}#trial h2{font-size:21px}#trial label.item{padding:6px 10px;min-height:50px}#trial img{height:37px;width:32px}#trial .modes button{font-size:14px}#trial .pre{font-size:12px}}
+@media(max-width:560px){#trial .list{grid-template-columns:1fr}#trial .t-top,#trial .steps,#trial .foot{padding:14px 16px}#trial h2{font-size:21px}#trial label.item{padding:6px 10px;min-height:50px}#trial .thumb{height:37px;width:32px}#trial .modes button{font-size:14px}#trial .pre{font-size:12px}}
 #trial .paper{user-select:text;-webkit-user-select:text}#trial .foot:has(#sendTrial:not([hidden])){display:grid;grid-template-columns:1fr 1fr;gap:7px}#trial .selectsum{grid-column:1/-1}#trial #sendTrial{display:flex;align-items:center;justify-content:center;text-align:center;background:#12714c;color:white;border-radius:13px;font-size:15px;font-weight:700;min-height:48px;text-decoration:none}#trial .foot:has(#sendTrial:not([hidden])) button{padding:8px 2px}@media(max-width:380px){#trial #sendTrial,#trial .foot:has(#sendTrial:not([hidden])) button{font-size:13px}}@media(max-height:480px){#trial .t-top{padding:7px 16px}#trial .t-top .help,#trial .t-top .pre{display:none}#trial .foot{padding:5px 12px}#trial .selectsum{margin:0}} </style>
 
 <script>
@@ -2470,24 +2475,33 @@ for(const [id,offset] of [['#prevMonth',-1],['#nextMonth',1]])q(id).onclick=()=>
  month=Math.max(d.getTime(),monthOf(taipeiNow()));day=null;hour=null;showMonth();
 };
 q('#clearDate').onclick=()=>{day=null;hour=null;showMonth()};
-function add(group,name,img){
+function add(group,name,src,style=''){
  const label=document.createElement('label'),box=document.createElement('input');label.className='item';box.type='checkbox';box.value=name;box.dataset.group=group;label.append(box);
- if(img){const pic=new Image();pic.src=img.src;pic.alt='';label.append(pic)}
- label.append(document.createTextNode(name));q('#choose'+group+' .list').append(label);return box;
+ const thumb=document.createElement('span'),pic=new Image();
+ thumb.className='thumb'+(style?' '+style:'');pic.src=src;pic.alt='';thumb.append(pic);label.append(thumb);
+ const caption=document.createElement('span'),version=name.indexOf('（');
+ if(version>0){
+  const variant=document.createElement('span');variant.style.whiteSpace='nowrap';variant.textContent=name.slice(version);
+  caption.append(name.slice(0,version),document.createElement('wbr'),variant);
+ }else caption.textContent=name;
+ label.append(caption);q('#choose'+group+' .list').append(label);return box;
 }
 document.querySelectorAll('h3[id^="product-"]').forEach(h=>{
  const name=h.textContent.trim(),img=h.closest('article').querySelector('img');
  if(h.id==='product-suncare'){
-  add('Care',name+'（小美人魚版）',img);
-  add('Care',name+'（米奇米妮版）');
+  add('Care',name+'（小美人魚版）',img.src);
+  add('Care',name+'（米奇米妮版）','/assets/v323/trial-cc-mickey-minnie.webp');
   const tip=document.createElement('div');
   tip.className='help';tip.style.gridColumn='1 / -1';
   tip.textContent='兩版防曬霜各算 1 款，兩版都選占 3 款中的 2 款。';
   q('#chooseCare .list').append(tip);
- }else add('Care',name,img);
+ }else add('Care',name,img.src);
 });
-document.querySelectorAll('article.sip').forEach(a=>add('Sip',a.querySelector('h4').textContent.trim(),a.querySelector('img')));
-for(const name of ['代餐・香醇奶茶','代餐・魔力可可','代餐・高纖濃湯','噗噗豬'])add('Sip',name);
+document.querySelectorAll('article.sip').forEach(a=>add('Sip',a.querySelector('h4').textContent.trim(),a.querySelector('img').src));
+add('Sip','代餐・香醇奶茶','/assets/v323/trial-milk-tea.webp','meal-tea');
+add('Sip','代餐・魔力可可','/assets/v323/trial-cocoa.webp');
+add('Sip','代餐・高纖濃湯','/assets/v323/trial-soup.webp','meal-soup');
+add('Sip','噗噗豬','/assets/v323/trial-pig.webp','pig');
 function update(){
  const care=plan==='sip'?[]:all('[data-group=Care]:checked'),sip=plan==='care'?[]:all('[data-group=Sip]:checked'),sum=plan==='both'?500:300;
  for(const [group,items] of [['Care',care],['Sip',sip]]){
